@@ -244,7 +244,7 @@ All academic information originates from the respective institutional portal.
 
 Visit:
 
-**https://varinder56.github.io/appli-site/privacy_policy.html**
+**https://varinder56.github.io/AGC-Assist/privacy_policy.html**
 
 ---
 
@@ -260,6 +260,6 @@ AGC Assist — Unofficial Student Companion for AGC
 
 <div align="center">
 
-### Built with Flutter ❤️
+### Built with Flutter
 
 </div>
