@@ -1,0 +1,205 @@
+{
+  "pdfUrl": "https://raw.githubusercontent.com/<YOUR_USERNAME>/<REPO_NAME>/main/calendar.pdf",
+  "events": [
+    {
+      "title": "Holiday",
+      "subtitle": "Martyrdom Day Shaheed Udham Singh",
+      "startDate": "2026-07-31",
+      "endDate": null,
+      "type": "holiday",
+      "highlight": false
+    },
+    {
+      "title": "Holiday",
+      "subtitle": "Independence Day",
+      "startDate": "2026-08-15",
+      "endDate": null,
+      "type": "holiday",
+      "highlight": false
+    },
+    {
+      "title": "Submission of MST Question Papers",
+      "subtitle": null,
+      "startDate": "2026-08-29",
+      "endDate": null,
+      "type": "academic",
+      "highlight": false
+    },
+    {
+      "title": "MST Begins",
+      "subtitle": "Best of Luck ❤️",
+      "startDate": "2026-09-01",
+      "endDate": "2026-09-08",
+      "type": "examination",
+      "highlight": true
+    },
+    {
+      "title": "Holiday",
+      "subtitle": "Shri Krishna Janam Ashtami 🪈",
+      "startDate": "2026-09-04",
+      "endDate": null,
+      "type": "holiday",
+      "highlight": false
+    },
+    {
+      "title": "Start of Assignment 1",
+      "subtitle": null,
+      "startDate": "2026-09-09",
+      "endDate": "2026-09-15",
+      "type": "assignment",
+      "highlight": true
+    },
+    {
+      "title": "Upload awards of MST and Assignment-1",
+      "subtitle": null,
+      "startDate": "2026-09-22",
+      "endDate": null,
+      "type": "academic",
+      "highlight": false
+    },
+    {
+      "title": "Holiday",
+      "subtitle": "Gandhi / Shastri Jayanti",
+      "startDate": "2026-10-02",
+      "endDate": null,
+      "type": "holiday",
+      "highlight": false
+    },
+    {
+      "title": "Holiday",
+      "subtitle": "Maharaja Agarsen Jyanti",
+      "startDate": "2026-10-11",
+      "endDate": null,
+      "type": "holiday",
+      "highlight": false
+    },
+    {
+      "title": "Start of Assignment-2",
+      "subtitle": null,
+      "startDate": "2026-10-19",
+      "endDate": "2026-10-27",
+      "type": "assignment",
+      "highlight": true
+    },
+    {
+      "title": "Holiday",
+      "subtitle": "Dussehra",
+      "startDate": "2026-10-20",
+      "endDate": null,
+      "type": "holiday",
+      "highlight": false
+    },
+    {
+      "title": "Holiday",
+      "subtitle": "Shri Valmiki Jayanti",
+      "startDate": "2026-10-26",
+      "endDate": null,
+      "type": "holiday",
+      "highlight": false
+    },
+    {
+      "title": "IUT / Special Classes",
+      "subtitle": null,
+      "startDate": "2026-10-28",
+      "endDate": "2026-11-04",
+      "type": "academic",
+      "highlight": false
+    },
+    {
+      "title": "Holiday",
+      "subtitle": "Karva Chauth 🌙",
+      "startDate": "2026-10-29",
+      "endDate": null,
+      "type": "holiday",
+      "highlight": false
+    },
+    {
+      "title": "Prep. Leaves / Int. Rp.",
+      "subtitle": null,
+      "startDate": "2026-11-05",
+      "endDate": "2026-11-10",
+      "type": "academic",
+      "highlight": false
+    },
+    {
+      "title": "Upload awards of Asst.-2 / IUT",
+      "subtitle": null,
+      "startDate": "2026-11-07",
+      "endDate": null,
+      "type": "academic",
+      "highlight": false
+    },
+    {
+      "title": "Holiday",
+      "subtitle": "Diwali 🪔",
+      "startDate": "2026-11-08",
+      "endDate": null,
+      "type": "holiday",
+      "highlight": true
+    },
+    {
+      "title": "Holiday",
+      "subtitle": "Vishwakarma Day",
+      "startDate": "2026-11-09",
+      "endDate": null,
+      "type": "holiday",
+      "highlight": false
+    },
+    {
+      "title": "Start of Examination",
+      "subtitle": "Best Of Luck ❤️",
+      "startDate": "2026-11-11",
+      "endDate": "2026-12-24",
+      "type": "examination",
+      "highlight": true
+    },
+    {
+      "title": "Holiday",
+      "subtitle": "Martyrdom Day S.Kartar Singh Sarabha",
+      "startDate": "2026-11-16",
+      "endDate": null,
+      "type": "holiday",
+      "highlight": false
+    },
+    {
+      "title": "Holiday",
+      "subtitle": "Prakash Utsav Shri Guru Nanak Dev Ji 🙏",
+      "startDate": "2026-11-24",
+      "endDate": null,
+      "type": "holiday",
+      "highlight": false
+    },
+    {
+      "title": "Holiday",
+      "subtitle": "Martyrdom Day Shri Guru Teg Bahadur Ji 🙏",
+      "startDate": "2026-12-14",
+      "endDate": null,
+      "type": "holiday",
+      "highlight": false
+    },
+    {
+      "title": "Holiday",
+      "subtitle": "Christmas Day 🎅",
+      "startDate": "2026-12-25",
+      "endDate": null,
+      "type": "holiday",
+      "highlight": false
+    },
+    {
+      "title": "Winter Vacations",
+      "subtitle": "☃️",
+      "startDate": "2026-12-26",
+      "endDate": null,
+      "type": "vacation",
+      "highlight": true
+    },
+    {
+      "title": "Holiday",
+      "subtitle": "Shahidi Sabha Shri Fatehgarh Sahib",
+      "startDate": "2026-12-28",
+      "endDate": null,
+      "type": "holiday",
+      "highlight": false
+    }
+  ]
+}
